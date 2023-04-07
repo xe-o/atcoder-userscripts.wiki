@@ -1,5 +1,3 @@
-# AtCoder Add Submissions Shortcuts
-
 ## 概要
 
 AtCoderの各問題ページのタブメニューに対して、任意のクエリパラメータと、`&f.Task=${問題ID}` を適用した状態で「すべての提出」ページを開くリンクを追加します。
