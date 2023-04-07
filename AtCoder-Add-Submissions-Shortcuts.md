@@ -5,13 +5,15 @@ AtCoderの各問題ページのタブメニューに対して、任意のクエ�
 デフォルトでは、**全ての AC 提出を実行時間の短い順に表示**する「Fastest」と、**全ての AC 提出をコード長順に表示**する「Shortest」の 2 つのリンクが追加されます。
 
 ユーザースクリプトマネージャは [Tampermonkey](https://www.tampermonkey.net/index.php) の使用を推奨します。
-Tampermonkey 以外のスクリプトマネージャにでの動作に関しては、現時点では未検証です。
-
 
 ## インストール
 
-[Greasy Fork のページ](https://greasyfork.org/ja/scripts/463453-atcoder-add-submissions-shortcuts) からインストールするか、[Install](https://greasyfork.org/scripts/463453-atcoder-add-submissions-shortcuts/code/AtCoder%20Add%20Submissions%20Shortcuts.user.js) をクリックして直接インストールします。
+1. ブラウザへ任意のユーザースクリプト管理ツールをインストールします。
 
+   - [Tampermonkey](https://www.tampermonkey.net/) (推奨)
+   - [Violentmonkey](https://violentmonkey.github.io/get-it/)
+
+2. [Greasy Fork のページ](https://greasyfork.org/ja/scripts/463453-atcoder-add-submissions-shortcuts) からインストールするか、[Install](https://greasyfork.org/scripts/463453-atcoder-add-submissions-shortcuts/code/AtCoder%20Add%20Submissions%20Shortcuts.user.js) をクリックして直接インストールします。
 
 ## ボタンを編集・追加する方法
 
