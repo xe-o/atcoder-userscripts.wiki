@@ -81,7 +81,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
     fastest: {
       label: "最速コード",
       icon: "time",
-      urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=Python3",
+      urlParams: "f.Status=AC&orderBy=time_consumption",
     },
     shortest: {
       label: "最短コード",
