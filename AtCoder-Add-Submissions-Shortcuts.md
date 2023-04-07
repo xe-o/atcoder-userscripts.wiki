@@ -24,7 +24,7 @@ AtCoderの各問題ページのタブメニューに対して、任意のクエ�
     fastest: {
       label: "Fastest",
       icon: "time",
-      urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=Python3",
+      urlParams: "f.Status=AC&orderBy=time_consumption",
     },
     shortest: {
       label: "Shortest",
