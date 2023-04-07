@@ -30,7 +30,7 @@ AtCoderの各問題ページのタブメニューに対して、任意のクエ�
       label: "Shortest",
       icon: "flag",
       urlParams: "f.Status=AC&orderBy=source_length",
-    }
+    },
   };
 ```
 
@@ -87,7 +87,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
       label: "最短コード",
       icon: "flag",
       urlParams: "f.Status=AC&orderBy=source_length",
-    }
+    },
 ```
 
 ただしこのラベルのままだと、多くの環境でメニュータブが複数行で表示されてしまうと思います。
@@ -99,9 +99,9 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ```javascript
     fastestCpp: {
       label: "C++",
-      icon: "time",
+      icon: "knight",
       urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=C%2B%2B",
-    }
+    },
 ```
 
 ### Python 3 の AC 提出を実行時間順で表示
@@ -109,9 +109,9 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ```javascript
     fastestPy: {
       label: "Python 3",
-      icon: "time",
+      icon: "knight",
       urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=Python3",
-    }
+    },
 ```
 
 ### 提出日時が古い順で AC 提出を表示
@@ -120,10 +120,10 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 
 ```javascript
     firstAC: {
-      label: "最速 AC",
-      icon: "time",
+      label: "FA",
+      icon: "ok-sign",
       urlParams: "f.Status=AC&orderBy=created",
-    }
+    },
 ```
 
 ### 最速 WA
@@ -134,10 +134,10 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 
 ```javascript
     firstWA: {
-      label: "最速 WA",
-      icon: "time",
+      label: "FW",
+      icon: "remove-sign",
       urlParams: "f.Status=WA&orderBy=created",
-    }
+    },
 ```
 
 なお、こちらも同様に、必ずしもコンテスト中の提出とは限らないため注意が必要です。
