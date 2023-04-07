@@ -81,7 +81,8 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ```
 
 ただしこのラベルのままだと、多くの環境でメニュータブが複数行で表示されてしまうと思います。
-気になる方は、ラベルを短くするか、[バーチャル順位表を非表示](#) にすることを検討してみてください。
+
+気になる方はラベルを短くするか、後述するスクリプトを使用して「バーチャル順位表」タブを非表示にしてみてください。
 
 ### C++ の AC 提出を実行時間順で表示
 
@@ -118,6 +119,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ### 最速 WA
 
 提出日時が古い順で WA 提出を表示します。これにより [First Wrong Answer](https://www.youtube.com/watch?v=64bvksQJ4Lo) が分かります。
+
 コンテストに出ているだけで素晴らしいので、くれぐれも悪用しないようにしましょう。
 
 ```javascript
