@@ -130,7 +130,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 
 提出日時が古い順で WA 提出を表示します。これにより [First Wrong Answer](https://www.youtube.com/watch?v=64bvksQJ4Lo) が分かります。
 
-コンテストに出ているだけで素晴らしいので、くれぐれも悪用しないようにしましょう。
+(コンテストに出ているだけで素晴らしいので、くれぐれも悪用しないようにしましょう。)
 
 ```javascript
     firstWA: {
