@@ -92,7 +92,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 
 ただしこのラベルのままだと、多くの環境でメニュータブが複数行で表示されてしまうと思います。
 
-気になる方はラベルを短くするか、後述するスクリプトを使用して「バーチャル順位表」タブを非表示にしてみてください。
+気になる方はラベルを短くするか、[後述するスクリプト](https://github.com/xe-o/atcoder-userscripts/wiki/AtCoder-Add-Submissions-Shortcuts#%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E9%A0%86%E4%BD%8D%E8%A1%A8%E3%81%AE%E9%9D%9E%E8%A1%A8%E7%A4%BA)を使用して「バーチャル順位表」タブを非表示にしてみてください。
 
 ### C++ の AC 提出を実行時間順で表示
 
