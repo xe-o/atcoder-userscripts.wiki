@@ -160,4 +160,4 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 本スクリプトに関するご連絡は [@xero_cats](https://twitter.com/xero_cats) へお願いいたします。
 
 不具合やご意見などありましたら、お気軽にご連絡ください。
-[GitHubリポジトリ](https://github.com/xe-o/atcoder-userscripts/blob/main/atcoder-add-submissions-shortcuts.js) への Issue の作成、Pull request もお待ちしております。
+[GitHubリポジトリ](https://github.com/xe-o/atcoder-userscripts/) への Issue の作成、Pull request もお待ちしております。
