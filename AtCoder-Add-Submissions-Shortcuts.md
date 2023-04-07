@@ -151,7 +151,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 [AtCoder Hide Virtual Standings Tab](https://greasyfork.org/ja/scripts/463444-atcoder-hide-virtual-standings-tab)
 
 このスクリプトでは、**問題ページでのみ**バーチャル順位表タブを非表示にします。
-他のコンテストページでは通常通りが表示されるので、常時有効化しておいても特に困らないと思います。
+他のコンテストページでは通常通り表示されるので、常時有効化しておいても特に困らないと思います。
 
 - - -
 
