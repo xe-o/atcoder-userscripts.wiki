@@ -1,6 +1,6 @@
 ## 概要
 
-AtCoderの各問題ページのタブメニューに対して、任意のクエリパラメータと、`&f.Task=${問題ID}` を適用した状態で「すべての提出」ページを開くリンクを追加するユーザースクリプトです。
+AtCoderの各問題ページのタブメニューに対して、任意のクエリパラメータと、`&f.Task=${開いている問題のID}` を適用した状態で「すべての提出」ページを開くリンクを追加するユーザースクリプトです。
 
 デフォルトでは、その問題の**全ての AC 提出を実行時間の短い順に表示**する「Fastest」と、**全ての AC 提出をコード長順に表示**する「Shortest」の 2 つのリンクが追加されます。
 
@@ -17,39 +17,41 @@ AtCoderの各問題ページのタブメニューに対して、任意のクエ�
 
 ## ボタンを編集・追加する方法
 
-スクリプト上部にある `buttonSettings` オブジェクトを編集してください。
+スクリプト上部にある配列 `linkSettings` を編集してください。
 
 ```javascript
-  const buttonSettings = {
-    fastest: {
+  const linkSettings = [
+    {
       label: "Fastest",
       icon: "time",
       urlParams: "f.Status=AC&orderBy=time_consumption",
     },
-    shortest: {
+    {
       label: "Shortest",
       icon: "flag",
       urlParams: "f.Status=AC&orderBy=source_length",
     },
-  };
+  ];
 ```
 
-プロパティ `label` がボタンのラベル、`icon` がラベル左に表示されるアイコン、`urlParams` が「すべての提出」ページのURLへ適用されるクエリパラメータになります。
+`label` がボタンのラベル、`icon` がラベル左に表示されるアイコン、`urlParams` が「すべての提出」ページのURLへ適用されるクエリパラメータになります。
 
-### `label` プロパティ
+### `label`
 
-`label` の値には日本語も設定できます。キーの名前と必ずとも一致させる必要はありません。
+ボタンのラベルです。日本語も設定できます。
 
+### `icon`
 
-### `icon` プロパティ
+ラベル左に表示されるアイコンです。
 
-`icon` には Bootstrap Glyphicons のアイコン名を入力します。
+ここには、Bootstrap Glyphicons のアイコン名を入力します。
 `glyphicon glyphicon-plus` を使用したい場合は、単に `plus` と入力してください。
 
 どんなアイコンが使用できるかは [Bootstrap Glyphicon Components](https://www.w3schools.com/bootstrap/bootstrap_ref_comp_glyphs.asp) を参照してください。
 
+### `urlParams`
 
-### `urlParams` プロパティ
+各タブのリンク先URLへ適用されるクエリパラメータになります。
 
 `urlParams` には、`/submissions?` より後ろのパラメータを入力してください。
 
@@ -67,25 +69,25 @@ https://atcoder.jp/contests/abc294/submissions?f.LanguageName=C%2B%2B&f.Status=A
 f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ```
 
-(`&f.User=` は空の要素で不要なため削除しています。残っていてもこの方法においては問題ありません。)
+(`&f.User=` は空の要素で不要なため削除しています。残っていてもこのケースにおいては問題ありません。)
 
 - - -
 
 ## 使用例
 
-以下に、`buttonSettings` へ追加するキーの例を示します。
+以下に、`linkSettings` の設定例を示します。
  
 ### ボタンのラベルを日本語にする
 
 デフォルトのボタンを、機能はそのままに日本語のラベルにしたものです。
 
 ```javascript
-    fastest: {
+    {
       label: "最速コード",
       icon: "time",
       urlParams: "f.Status=AC&orderBy=time_consumption",
     },
-    shortest: {
+    {
       label: "最短コード",
       icon: "flag",
       urlParams: "f.Status=AC&orderBy=source_length",
@@ -99,7 +101,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ### C++ の AC 提出を実行時間順で表示
 
 ```javascript
-    fastestCpp: {
+    {
       label: "C++",
       icon: "knight",
       urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=C%2B%2B",
@@ -109,7 +111,17 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ### Python 3 の AC 提出を実行時間順で表示
 
 ```javascript
-    fastestPy: {
+    {
+      label: "Rust",
+      icon: "knight",
+      urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=Rust",
+    },
+```
+
+### Python 3 の AC 提出を実行時間順で表示
+
+```javascript
+    {
       label: "Python 3",
       icon: "knight",
       urlParams: "f.Status=AC&orderBy=time_consumption&f.LanguageName=Python3",
@@ -121,7 +133,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 「すべての提出」ページには、コンテスト中や終了後の提出はもちろん、公開されているものであれば、Writer さんなどによるコンテスト開始前の提出も表示されるため、この方法で表示される**最も古い提出と、順位表における最速正解者の提出 (FA) は一致しない**場合がほとんどだと思います。
 
 ```javascript
-    firstAC: {
+    {
       label: "FA",
       icon: "ok-sign",
       urlParams: "f.Status=AC&orderBy=created",
@@ -135,7 +147,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 (コンテストに出ているだけで素晴らしいので、くれぐれも悪用しないようにしましょう。)
 
 ```javascript
-    firstWA: {
+    {
       label: "FW",
       icon: "remove-sign",
       urlParams: "f.Status=WA&orderBy=created",
@@ -144,6 +156,17 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 
 なお、こちらも同様に、必ずしもコンテスト中の提出とは限らないため注意が必要です。
 
+### tourist 
+
+その問題に対する tourist の提出一覧を表示します。
+
+```javascript
+    {
+      label: "tourist",
+      icon: "remove-sign",
+      urlParams: "f.User=tourist",
+    },
+```
 
 ## バーチャル順位表の非表示
 
