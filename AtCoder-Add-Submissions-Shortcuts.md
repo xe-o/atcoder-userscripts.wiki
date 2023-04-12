@@ -4,6 +4,8 @@ AtCoderの各問題ページのタブメニューに対して、任意のクエ�
 
 デフォルトでは、その問題の**全ての AC 提出を実行時間の短い順に表示**する「Fastest」と、**全ての AC 提出をコード長順に表示**する「Shortest」の 2 つのリンクが追加されます。
 
+コンテスト期間中の問題や、[A - Welcome to AtCoder](https://atcoder.jp/contests/practice/tasks/practice_1) などの他ユーザーの提出が公開されていない問題に関しては、本スクリプトで追加するタブは表示されないようにしています。
+
 ユーザースクリプトマネージャは [Tampermonkey](https://www.tampermonkey.net/index.php) の使用を推奨します。
 
 ## インストール
