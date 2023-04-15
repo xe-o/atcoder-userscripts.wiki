@@ -165,7 +165,7 @@ f.LanguageName=C%2B%2B&f.Status=AC&orderBy=time_consumption
 ```javascript
     {
       label: "tourist",
-      icon: "remove-sign",
+      icon: "user",
       urlParams: "f.User=tourist",
     },
 ```
