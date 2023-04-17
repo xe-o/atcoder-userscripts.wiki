@@ -11,10 +11,10 @@
 
 ## コンテスト・問題ページ
 
-- [AtCoder Add Submissions Shortcuts][aass-wiki] - 各問題ページのタブメニューに対して、任意のフィルター・並び順を適用した状態でその問題の提出一覧を開くリンクを追加
+- [AtCoder Add Submissions Shortcuts][aass-wiki] - 提出一覧ページをすぐに開けるように
 - [AtCoder Crouch Start][acs-wiki] - 開始前のコンテストページにA問題へのリンクを追加
-- [AtCoder Copy Contest ID][acci-wiki] - コンテストページのナビゲーションバーへ、コンテストIDをコピーするためのボタンを追加
-- [AtCoder Hide Virtual Standings Tab][ahvst-wiki] - 問題ページの「バーチャル順位表」のタブを非表示に
+- [AtCoder Copy Contest ID][acci-wiki] - コンテストIDをコピーするボタンを追加
+- [AtCoder Hide Virtual Standings Tab][ahvst-wiki] - 問題ページでバーチャル順位表のタブを非表示に
 
 [aass-wiki]: https://github.com/xe-o/atcoder-userscripts/wiki/AtCoder-Add-Submissions-Shortcuts
 [ahvst-wiki]: https://github.com/xe-o/atcoder-userscripts/wiki/AtCoder-Hide-Virtual-Standings-Tab
